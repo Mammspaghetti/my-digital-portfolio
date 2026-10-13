@@ -79,9 +79,9 @@ export function HeroSection() {
             initial={{ opacity: 0, x: 30 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.7, delay: 0.2 }}
-            className="hidden lg:block"
+            className="w-full"
           >
-            <div className="rounded-lg border border-border bg-card p-6 font-mono text-sm shadow-2xl">
+            <div className="rounded-lg border border-border bg-card p-4 font-mono text-xs shadow-2xl sm:p-6 sm:text-sm">
 
               {/* Window dots */}
               <div className="mb-4 flex gap-2">
@@ -90,15 +90,15 @@ export function HeroSection() {
                 <span className="h-3 w-3 rounded-full bg-terminal-green/70" />
               </div>
 
-              {/* CODE */}
-              <div className="space-y-1">
+              {/* CODE — scroll horizontal sur petits écrans plutôt que de casser la mise en page */}
+              <div className="space-y-1 overflow-x-auto">
                 {codeLines.map((line, i) => (
                   <motion.div
                     key={i}
                     initial={{ opacity: 0, x: -10 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.3, delay: 0.5 + i * 0.1 }}
-                    className="flex"
+                    className="flex whitespace-nowrap"
                   >
                     <span className="mr-4 select-none text-muted-foreground/50">
                       {String(i + 1).padStart(2, "0")}
@@ -132,7 +132,7 @@ export function HeroSection() {
               {/* 🚀 CTA ALIGNÉ */}
               <Button
                 asChild
-                className="w-full relative overflow-hidden bg-gradient-to-r from-primary to-accent text-black px-6 py-5 text-base shadow-lg shadow-primary/30 hover:scale-105 transition-transform group"
+                className="w-full relative overflow-hidden bg-gradient-to-r from-primary to-accent text-black px-4 py-5 text-sm shadow-lg shadow-primary/30 hover:scale-105 transition-transform group sm:px-6 sm:text-base"
               >
                 <Link to="/projets" className="flex items-center justify-center gap-2">
                   

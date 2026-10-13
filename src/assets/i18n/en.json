@@ -16,6 +16,33 @@
     "projects": "Projects",
     "language": "Language"
   },
+  "projects": {
+    "command": "ls ./projects",
+    "title": "Mini-Projects",
+    "description": "A selection of projects across different languages and technologies.",
+    "link": "Link",
+    "download": "Download",
+    "code": "Code",
+    "info": "Info",
+    "tags": "Tags",
+    "close": "Close"
+  },
+  "map": {
+    "sidebarTitle": "Countries",
+    "unknownRegion": "Unknown",
+    "loading": "Loading countries…",
+    "coldStart": "The free server is waking up, this can take up to a minute.",
+    "error": "Could not reach the countries API.",
+    "retry": "Retry",
+    "population": "Population",
+    "capital": "Capital",
+    "continent": "Continent",
+    "na": "N/A"
+  },
+  "notFound": {
+    "message": "Oops! This page does not exist.",
+    "home": "Back to home"
+  },
   "cv": {
     "title": "My Journey",
     "download": "Download PDF",

@@ -3,6 +3,7 @@ import { Download, Github, Globe, Info } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 
 import projects from "@/data/avaibleProjects.json";
 
@@ -21,6 +22,7 @@ const dotColorClasses = {
 };
 
 export default function Projets() {
+  const { t } = useTranslation();
   const [selectedProject, setSelectedProject] = useState<any>(null);
 
   return (
@@ -33,15 +35,15 @@ export default function Projets() {
           className="mb-12"
         >
           <p className="font-mono text-sm text-primary text-glow">
-            &gt; ls ./projets
+            &gt; {t("projects.command")}
           </p>
 
           <h1 className="mt-2 font-display text-3xl font-bold">
-            Mini-Projets
+            {t("projects.title")}
           </h1>
 
           <p className="mt-3 max-w-lg text-muted-foreground">
-            Une sélection de projets dans différents langages et technologies.
+            {t("projects.description")}
           </p>
         </motion.div>
 
@@ -81,12 +83,12 @@ export default function Projets() {
                     {project.linkUrl.startsWith("http") ? (
                       <a href={project.linkUrl} target="_blank" className="flex items-center gap-1">
                         <Globe className="h-3 w-3" />
-                        Lien
+                        {t("projects.link")}
                       </a>
                     ) : (
                       <Link to={project.linkUrl} className="flex items-center gap-1">
                         <Globe className="h-3 w-3" />
-                        Lien
+                        {t("projects.link")}
                       </Link>
                     )}
                   </Button>
@@ -99,7 +101,7 @@ export default function Projets() {
                       className="flex items-center gap-1"
                     >
                       <Download className="h-3 w-3" />
-                      Download
+                      {t("projects.download")}
                     </a>
                   </Button>
                 )}
@@ -107,7 +109,7 @@ export default function Projets() {
                   <Button size="sm" variant="outline" asChild>
                     <a href={project.githubUrl} target="_blank" className="flex items-center gap-1">
                       <Github className="h-3 w-3" />
-                      Code
+                      {t("projects.code")}
                     </a>
                   </Button>
                 )}
@@ -119,7 +121,7 @@ export default function Projets() {
                     className="flex items-center gap-1"
                   >
                     <Info className="h-4 w-4" />
-                    Info
+                    {t("projects.info")}
                   </Button>
                 )}
               </div>
@@ -134,6 +136,7 @@ export default function Projets() {
             <div className="bg-card p-6 rounded-lg max-w-md relative">
               <button
                 className="absolute top-2 right-2"
+                aria-label={t("projects.close")}
                 onClick={() => setSelectedProject(null)}
               >
                 ✕
@@ -145,7 +148,7 @@ export default function Projets() {
                 {selectedProject.description}
               </p>
               <p className="text-xs mb-3">
-                Tags: {selectedProject.tags.join(", ")}
+                {t("projects.tags")}: {selectedProject.tags.join(", ")}
               </p>
               {selectedProject.info && (
                 <div

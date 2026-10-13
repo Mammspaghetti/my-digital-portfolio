@@ -16,12 +16,40 @@
     "projects": "Progetti",
     "language": "Lingua"
   },
+  "projects": {
+    "command": "ls ./progetti",
+    "title": "Mini-Progetti",
+    "description": "Una selezione di progetti in diversi linguaggi e tecnologie.",
+    "link": "Link",
+    "download": "Scarica",
+    "code": "Codice",
+    "info": "Info",
+    "tags": "Tag",
+    "close": "Chiudi"
+  },
+  "map": {
+    "sidebarTitle": "Paesi",
+    "unknownRegion": "Sconosciuto",
+    "loading": "Caricamento dei paesi…",
+    "coldStart": "Il server gratuito si sta riattivando, può richiedere fino a un minuto.",
+    "error": "Impossibile raggiungere l'API dei paesi.",
+    "retry": "Riprova",
+    "population": "Popolazione",
+    "capital": "Capitale",
+    "continent": "Continente",
+    "na": "N/D"
+  },
+  "notFound": {
+    "message": "Ops! Questa pagina non esiste.",
+    "home": "Torna alla home"
+  },
   "cv": {
     "title": "Il Mio Percorso",
     "download": "Scarica PDF",
     "experience": "Esperienze",
     "education": "Formazione",
     "skills": "Competenze",
+    "learning": "In corso",
     "experienceList": [
         {
         "period": "2025 — ",

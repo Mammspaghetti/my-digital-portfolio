@@ -16,6 +16,33 @@
     "projects": "Projets",
     "language": "Langue"
   },
+  "projects": {
+    "command": "ls ./projets",
+    "title": "Mini-Projets",
+    "description": "Une sélection de projets dans différents langages et technologies.",
+    "link": "Lien",
+    "download": "Télécharger",
+    "code": "Code",
+    "info": "Info",
+    "tags": "Tags",
+    "close": "Fermer"
+  },
+  "map": {
+    "sidebarTitle": "Pays",
+    "unknownRegion": "Inconnu",
+    "loading": "Chargement des pays…",
+    "coldStart": "Le serveur gratuit sort de veille, cela peut prendre jusqu'à une minute.",
+    "error": "Impossible de joindre l'API des pays.",
+    "retry": "Réessayer",
+    "population": "Population",
+    "capital": "Capitale",
+    "continent": "Continent",
+    "na": "N/D"
+  },
+  "notFound": {
+    "message": "Oups ! Cette page n'existe pas.",
+    "home": "Retour à l'accueil"
+  },
   "cv": {
     "title": "Mon Parcours",
     "download": "Télécharger PDF",

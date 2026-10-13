@@ -18,4 +18,11 @@ i18n
     interpolation: { escapeValue: false }
   });
 
+// Garde l'attribut lang du <html> synchronisé (SEO + lecteurs d'écran)
+const syncHtmlLang = (lng: string) => {
+  document.documentElement.lang = lng;
+};
+syncHtmlLang(i18n.language);
+i18n.on("languageChanged", syncHtmlLang);
+
 export default i18n; // ça doit rester "export default i18n"
