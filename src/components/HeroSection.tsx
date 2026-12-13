@@ -8,14 +8,18 @@ export function HeroSection() {
   const { t } = useTranslation();
 
   const codeLines = [
-    { prefix: "const", keyword: " player", op: " = {" },
-    { prefix: "  name:", value: ' "Guillaume PITIS",' },
-    { prefix: "  class:", value: ' "Full-Stack Developer",' },
-    { prefix: "  level:", value: ' "4-5 years XP",' },
-    { prefix: "  stack:", value: ' ["Angular", "React", "Java", ".NET"],' },
-    { prefix: "  mindset:", value: ' "Build. Break. Improve.",' },
-
-    { prefix: "}", op: ";" },
+      { prefix: "const", keyword: " engineer", op: " = {" },
+      { prefix: "  name:", value: ' "Guillaume PITIS",' },
+      { prefix: "  role:", value: ' "Software Engineer",' },
+      { prefix: "  experience:", value: ' "5+ years",' },
+      { prefix: "  focus:", value: ' "Software Design & Engineering",' },
+      { prefix: "  frontend:", value: ' ["Angular", "React", "TypeScript"],' },
+      { prefix: "  backend:", value: ' ["PHP", "Laravel", "Java"],' },
+      { prefix: "  architecture:", value: ' ["REST APIs", "System Design"],' },
+      { prefix: "  practices:", value: ' ["Clean Code", "Problem Solving", "Code Quality"],' },
+      { prefix: "  mindset:", value: ' "Think. Design. Build. Improve.",' },
+      { prefix: "  mission:", value: ' "Turning ideas into reliable software."' },
+      { prefix: "}", op: ";" },
   ];
     
   return (
