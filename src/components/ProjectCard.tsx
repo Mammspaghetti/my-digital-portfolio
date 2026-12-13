@@ -109,7 +109,7 @@ export default function ProjectCard({ project, index = 0, featured = false, onIn
       </div>
 
       {/* Panneau CodeDNA : résumé des langages, détails en pop-up */}
-      {project.githubUrl && <ProjectDna title={project.title} githubUrl={project.githubUrl} />}
+      <ProjectDna title={project.title} githubUrl={project.githubUrl} />
     </motion.div>
   );
 }

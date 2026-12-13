@@ -10,7 +10,7 @@ import { LanguagePie } from "./LanguagePie";
 
 interface Props {
   title: string;
-  githubUrl: string;
+  githubUrl?: string;
 }
 
 /** Petit panneau CodeDNA affiché sous une carte projet : camembert + top 3 des langages. */
@@ -23,7 +23,7 @@ export function ProjectDna({ title, githubUrl }: Props) {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    if (!visible) return;
+    if (!visible || !githubUrl) return;
     let cancelled = false;
     fetchRepoLanguages(githubUrl)
       .then((l) => !cancelled && setShares(toShares(l)))
@@ -34,6 +34,16 @@ export function ProjectDna({ title, githubUrl }: Props) {
   }, [visible, githubUrl]);
 
   const top = shares?.slice(0, 3) ?? [];
+
+  // Pas de repository GitHub connu : on l'indique sans interroger l'API.
+  if (!githubUrl) {
+    return (
+      <div className="mt-4 flex items-center gap-2 rounded-md border border-dashed border-border p-3 text-xs text-muted-foreground">
+        <Dna className="size-3" />
+        CodeDNA non disponible
+      </div>
+    );
+  }
 
   return (
     <>
@@ -66,7 +76,7 @@ export function ProjectDna({ title, githubUrl }: Props) {
         ) : (
           <span className="flex items-center gap-2 p-1 text-xs text-muted-foreground">
             <Dna className="size-3" />
-            {error ? "CodeDNA indisponible" : shares ? "Aucun code détecté" : "Analyse CodeDNA…"}
+            {error ? "CodeDNA non disponible" : shares ? "Aucun code détecté" : "Analyse CodeDNA…"}
           </span>
         )}
       </button>
