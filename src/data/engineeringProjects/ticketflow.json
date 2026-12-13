@@ -1,0 +1,13 @@
+{
+  "title": "TicketFlow — Gestionnaire de tickets",
+  "description": "Application de gestion de tickets (type Jira simplifié) : projets de référence pour démontrer la maîtrise du back-end Java, de la conception logicielle et de l'architecture.",
+  "highlights": [
+    "API REST Spring Boot en architecture en couches (controller / service / repository)",
+    "Persistance PostgreSQL et modèle de données relationnel",
+    "Front Angular consommant l'API"
+  ],
+  "tags": ["Java", "Spring Boot", "Angular", "PostgreSQL"],
+  "status": "in-progress",
+  "order": 1,
+  "color": "terminal-green"
+}

@@ -40,7 +40,7 @@ Two separate content pipelines — know which one a change belongs to:
    - `experienceList`: `{ period, title, company, description }`
    - `educationList`: `{ period, title, school, description }`
    - `skillsList` / `willSkillsList`: `{ category, items[] }`
-2. **Projects** come from `src/data/avaibleProjects.json` (typo in filename is intentional/load-bearing — it is the import path in `src/pages/Projets.tsx`). Each entry: `title`, `description`, `tags[]`, optional `linkUrl`, `downloadUrl`, `githubUrl`, `info`, and a required `color`.
+2. **Projects** come from `src/data/engineeringProjects/*.json` (recruiter-facing) and `src/data/personnalProjects/*.json` (one object per file, loaded by `src/data/projects.ts` via `import.meta.glob`, rendered by `src/components/ProjectCard.tsx`; `personnalProjects` spelling is load-bearing). Each entry: `title`, `description`, `tags[]`, optional `linkUrl`, `downloadUrl`, `githubUrl`, `info`, and a required `color`.
    - `color` must be one of `terminal-green | terminal-yellow | terminal-blue | terminal-pink` — `Projets.tsx` maps it through the `colorClasses`/`dotColorClasses` lookup tables and any other value renders `undefined` classes.
    - `linkUrl` starting with `http` renders an external `<a>`; otherwise it renders a router `<Link>` (that is how the internal `/map` project links).
    - `info` is injected with `dangerouslySetInnerHTML`, so it may contain HTML — and is also what gates the "Info" modal button.

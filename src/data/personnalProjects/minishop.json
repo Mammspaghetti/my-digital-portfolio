@@ -1,0 +1,8 @@
+{
+  "title": "Mini Shop",
+  "description": "Développement d'un site d'e-Commerce, pour s'entraîner à l'utilisation de Spring Boot.",
+  "tags": ["Java (21)", "JRE-21", "Spring-Boot 4.2", "Swing", "Eclipse"],
+  "downloadUrl": "",
+  "githubUrl": "https://github.com/Mammspaghetti/MyShop",
+  "color": "terminal-green"
+}

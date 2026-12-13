@@ -1,0 +1,19 @@
+  {
+    "title": "Eurovision Project (Python / React)",
+    "description": "API complète avec Flask, flagger, authentification JWT et base PostgreSQL.",
+    "highlights": [
+      "API Flask avec authentification JWT",
+      "Persistance PostgreSQL",
+      "Front React séparé, publié sur GitHub Pages"
+    ],
+    "tags": [
+      "Python",
+      "React",
+      "Flask",
+      "PostgreSQL"
+    ],
+    "linkUrl": "https://mammspaghetti.github.io/Eurovision/",
+    "githubUrl": "https://github.com/Mammspaghetti/Eurovision",
+    "info": "Site de vote pour l'eurovision",
+    "color": "terminal-pink"
+  }

@@ -1,0 +1,13 @@
+{
+  "title": "CloudForge — Plateforme cloud événementielle",
+  "description": "Concevoir, déployer et superviser une application cloud native, pilotée par les événements.",
+  "highlights": [
+    "Architecture événementielle serverless (Lambda, SQS)",
+    "Stockage S3 et DynamoDB",
+    "Infrastructure décrite et déployée avec Terraform"
+  ],
+  "tags": ["AWS", "Lambda", "S3", "SQS", "DynamoDB", "Terraform"],
+  "status": "planned",
+  "order": 2,
+  "color": "terminal-blue"
+}

@@ -1,29 +1,12 @@
 import { motion } from "framer-motion";
-import { Download, Github, Globe, Info } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import { useState } from "react";
-import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-
-import projects from "@/data/avaibleProjects.json";
-
-const colorClasses = {
-  "terminal-green": "border-terminal-green/30 hover:border-terminal-green/60",
-  "terminal-yellow": "border-terminal-yellow/30 hover:border-terminal-yellow/60",
-  "terminal-blue": "border-terminal-blue/30 hover:border-terminal-blue/60",
-  "terminal-pink": "border-terminal-pink/30 hover:border-terminal-pink/60",
-};
-
-const dotColorClasses = {
-  "terminal-green": "bg-terminal-green",
-  "terminal-yellow": "bg-terminal-yellow",
-  "terminal-blue": "bg-terminal-blue",
-  "terminal-pink": "bg-terminal-pink",
-};
+import ProjectCard from "@/components/ProjectCard";
+import { engineeringProjects, personalProjects, type Project } from "@/data/projects";
 
 export default function Projets() {
   const { t } = useTranslation();
-  const [selectedProject, setSelectedProject] = useState<any>(null);
+  const [selectedProject, setSelectedProject] = useState<Project | null>(null);
 
   return (
     <div className="min-h-screen bg-grid pt-20">
@@ -47,88 +30,35 @@ export default function Projets() {
           </p>
         </motion.div>
 
-        {/* GRID */}
-        <div className="grid gap-6 sm:grid-cols-3 lg:grid-cols-4">
+        {/* INGÉNIERIE LOGICIELLE & ARCHITECTURE (mis en avant) */}
+        <section className="mb-14">
+          <h2 className="mb-1 font-display text-xl font-bold">
+            <span className="text-primary">&gt;</span> {t("projects.engineeringTitle")}
+          </h2>
+          <p className="mb-6 max-w-2xl text-sm text-muted-foreground">
+            {t("projects.engineeringDescription")}
+          </p>
+          <div className="grid gap-6 sm:grid-cols-3 lg:grid-cols-4">
+            {engineeringProjects.map((project, i) => (
+              <ProjectCard key={project.title} project={project} index={i} featured onInfo={setSelectedProject} />
+            ))}
+          </div>
+        </section>
 
-          {projects.map((project, i) => (
-            <motion.div
-              key={project.title}
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: i * 0.08 }}
-              className={`rounded-lg border bg-card p-5 flex flex-col ${colorClasses[project.color]}`}
-            >
-              {/* Header + title */}
-              <div className="mb-3 flex items-center gap-2">
-                <span className={`h-2 w-2 rounded-full ${dotColorClasses[project.color]}`} />
-                <h3 className="font-mono text-sm font-semibold">{project.title}</h3>
-              </div>
-
-              {/* Description */}
-              <p className="mb-4 text-sm text-muted-foreground">{project.description}</p>
-
-              {/* Tags */}
-              <div className="mb-4 flex flex-wrap gap-1.5">
-                {project.tags.map((tag) => (
-                  <span key={tag} className="rounded border px-1.5 py-0.5 text-[10px]">
-                    {tag}
-                  </span>
-                ))}
-              </div>
-
-              {/* BOUTONS - toujours en bas */}
-              <div className="mt-auto flex gap-2">
-                {project.linkUrl && (
-                  <Button size="sm" variant="outline" asChild>
-                    {project.linkUrl.startsWith("http") ? (
-                      <a href={project.linkUrl} target="_blank" className="flex items-center gap-1">
-                        <Globe className="h-3 w-3" />
-                        {t("projects.link")}
-                      </a>
-                    ) : (
-                      <Link to={project.linkUrl} className="flex items-center gap-1">
-                        <Globe className="h-3 w-3" />
-                        {t("projects.link")}
-                      </Link>
-                    )}
-                  </Button>
-                )}
-                {project.downloadUrl && (
-                  <Button size="sm" variant="outline" asChild>
-                    <a
-                      href={project.downloadUrl}
-                      download
-                      className="flex items-center gap-1"
-                    >
-                      <Download className="h-3 w-3" />
-                      {t("projects.download")}
-                    </a>
-                  </Button>
-                )}
-                {project.githubUrl && (
-                  <Button size="sm" variant="outline" asChild>
-                    <a href={project.githubUrl} target="_blank" className="flex items-center gap-1">
-                      <Github className="h-3 w-3" />
-                      {t("projects.code")}
-                    </a>
-                  </Button>
-                )}
-                {project.info && (
-                  <Button
-                    size="sm"
-                    variant="outline"
-                    onClick={() => setSelectedProject(project)}
-                    className="flex items-center gap-1"
-                  >
-                    <Info className="h-4 w-4" />
-                    {t("projects.info")}
-                  </Button>
-                )}
-              </div>
-            </motion.div>
-          ))}
-
-        </div>
+        {/* AUTRES MINI-PROJETS */}
+        <section>
+          <h2 className="mb-1 font-display text-xl font-bold">
+            <span className="text-primary">&gt;</span> {t("projects.sideTitle")}
+          </h2>
+          <p className="mb-6 max-w-2xl text-sm text-muted-foreground">
+            {t("projects.sideDescription")}
+          </p>
+          <div className="grid gap-6 sm:grid-cols-3 lg:grid-cols-4">
+            {personalProjects.map((project, i) => (
+              <ProjectCard key={project.title} project={project} index={i} onInfo={setSelectedProject} />
+            ))}
+          </div>
+        </section>
 
         {/* POPUP INFO */}
         {selectedProject && (

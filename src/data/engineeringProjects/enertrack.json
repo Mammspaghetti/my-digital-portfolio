@@ -1,0 +1,13 @@
+{
+  "title": "EnerTrack — Supervision énergétique IoT",
+  "description": "Système distribué, temps réel et orienté données pour superviser la consommation énergétique à partir de capteurs IoT.",
+  "highlights": [
+    "Ingestion temps réel des mesures via MQTT",
+    "Séries temporelles stockées dans TimescaleDB",
+    "Tableau de bord Angular, services conteneurisés avec Docker"
+  ],
+  "tags": ["Java", "MQTT", "TimescaleDB", "Angular", "Docker"],
+  "status": "planned",
+  "order": 3,
+  "color": "terminal-yellow"
+}
