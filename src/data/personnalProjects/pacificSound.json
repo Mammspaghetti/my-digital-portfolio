@@ -1,14 +1,15 @@
 {
-"title": "Pacific Sound System (Java)",
-"description": "Lecteur de playlists de musiques/sons prédéfinis dans un dossier assets avec Java Swing.",
-"tags": [
-    "Java (21)",
-    "JRE-21",
-    "Swing",
-    "Eclipse"
-],
-"downloadUrl": "https://github.com/Mammspaghetti/GPSoundSystem/archive/refs/tags/v1.0.zip",
-"githubUrl": "https://github.com/Mammspaghetti/GPSoundSystem",
-"info": "Application desktop Java Swing capable de lire des fichiers WAV stockés dans un dossier assets.",
-"color": "terminal-yellow"
+    "order": 3,
+    "title": "Pacific Sound System (Java)",
+    "description": "Lecteur de playlists de musiques/sons prédéfinis dans un dossier assets avec Java Swing.",
+    "tags": [
+        "Java (21)",
+        "JRE-21",
+        "Swing",
+        "Eclipse"
+    ],
+    "downloadUrl": "https://github.com/Mammspaghetti/GPSoundSystem/archive/refs/tags/v1.0.zip",
+    "githubUrl": "https://github.com/Mammspaghetti/GPSoundSystem",
+    "info": "Application desktop Java Swing capable de lire des fichiers WAV stockés dans un dossier assets.",
+    "color": "terminal-yellow"
 }

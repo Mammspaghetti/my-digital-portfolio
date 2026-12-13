@@ -1,0 +1,13 @@
+{
+  "title": "EnerTrack — Supervision énergétique IoT",
+  "description": "Capacité à intégrer l'IA dans des processus professionnels.",
+  "highlights": [
+    "Automatiser la gestion de tickets avec l'IA",
+    "",
+    ""
+  ],
+  "tags": ["Claude", "Agents", "RAG", "Automation", "Spring Boot", "Python", "Architecture Hexagonal"],
+  "status": "planned",
+  "order": 4,
+  "color": "terminal-pink"
+}

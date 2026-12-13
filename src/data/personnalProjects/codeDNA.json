@@ -1,0 +1,8 @@
+{
+  "title": "CodeDNA — Analyse des langages GitHub",
+  "order": 5,
+  "description": "Outil web qui analyse les repositories GitHub d'un utilisateur : répartition des langages par projet et globale, niveaux de maîtrise, et comparateur entre deux profils.",
+  "tags": ["React", "TypeScript", "GitHub API", "SVG", "Tailwind"],
+  "linkUrl": "/codedna",
+  "color": "terminal-green"
+}

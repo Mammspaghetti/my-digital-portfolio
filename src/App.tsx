@@ -6,6 +6,7 @@ import { Navbar } from "@/components/Navbar";
 import Index from "./pages/Index.tsx";
 import CV from "./pages/CV.tsx";
 import Projets from "./pages/Projets.tsx";
+import CodeDnaPage from "./pages/CodeDnaPage.tsx";
 import NotFound from "./pages/NotFound.tsx";
 import { Route, Routes } from "react-router-dom";
 
@@ -21,6 +22,7 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/cv" element={<CV />} />
           <Route path="/projets" element={<Projets />} />
+          <Route path="/codedna" element={<CodeDnaPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
     </TooltipProvider>

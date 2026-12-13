@@ -1,5 +1,6 @@
 {
   "title": "SpaghettiCountries Map Interactive",
+  "order":4,
   "description": "Application web interactive permettant d'explorer les pays du monde sur une carte. Le backend Java Spring Boot récupère et expose les données des pays via une API REST consommée par le frontend React.",
   "tags": [
     "Java 21",
@@ -16,7 +17,7 @@
 
   "info": "Application full-stack permettant d'afficher et d'explorer les pays du monde sur une carte interactive.",
 
-  "color": "terminal-blue",
+  "color": "terminal-pink",
 
   "sections": {
     "architecture": {

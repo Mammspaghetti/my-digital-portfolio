@@ -3,6 +3,7 @@ import { Download, Github, Globe, Info } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { Button } from "@/components/ui/button";
+import { ProjectDna } from "@/components/codedna/ProjectDna";
 import type { Project, ProjectColor } from "@/data/projects";
 
 const colorClasses: Record<ProjectColor, string> = {
@@ -106,6 +107,9 @@ export default function ProjectCard({ project, index = 0, featured = false, onIn
           </Button>
         )}
       </div>
+
+      {/* Panneau CodeDNA : résumé des langages, détails en pop-up */}
+      {project.githubUrl && <ProjectDna title={project.title} githubUrl={project.githubUrl} />}
     </motion.div>
   );
 }

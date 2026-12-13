@@ -1,5 +1,6 @@
   {
     "title": "Eurovision Project (Python / React)",
+    "order": 1,
     "description": "API complète avec Flask, flagger, authentification JWT et base PostgreSQL.",
     "highlights": [
       "API Flask avec authentification JWT",
